@@ -12,41 +12,37 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
 
 
 ===== [1/1] Kinda =====
-[1]Kinda       |06:58:18 | 26-12-2026| login OK @kindazerica | score=4860 rank=937
-[1]Kinda       |06:58:18 | 26-12-2026| serverTime=2026-12-26T06:58:18.000Z local=2026-12-26T06:58:18.197Z
+[1]Kinda       |06:50:43 | 27-12-2026| login OK @kindazerica | score=4920 rank=914
+[1]Kinda       |06:50:43 | 27-12-2026| serverTime=2026-12-27T06:50:43.000Z local=2026-12-27T06:50:43.750Z
 --> [1]Kinda menjalankan: Claim Daily
-[1]Kinda       |06:58:19 | 26-12-2026| daily: OK +10 poin score=4870
---> [1]Kinda menjalankan: Auto All Tasks (4 pending)
-[1]Kinda       |06:58:21 | 26-12-2026| [1/4] 10af55bd (repost) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668
-[1]Kinda       |06:58:21 | 26-12-2026| delay 10s...
-[1]Kinda       |06:58:32 | 26-12-2026| [2/4] f566305b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":20,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668 | proof=https://x.com/kindazerica/status/2136717761094009906
-[1]Kinda       |06:58:32 | 26-12-2026| delay 10s...
-[1]Kinda       |06:58:44 | 26-12-2026| [3/4] 2f2eb27b (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668 | proof=https://x.com/kindazerica/status/2136717750133193736
-[1]Kinda       |06:58:44 | 26-12-2026| delay 10s...
-[1]Kinda       |06:58:55 | 26-12-2026| [4/4] d6ccadfc (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:213668 | proof=https://x.com/kindazerica/status/2136718100917157398
-[1]Kinda       |06:58:55 | 26-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
-[1]Kinda       |06:58:57 | 26-12-2026| [1/1] 10af55bd (repost) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"10af55bd-5bfc-4f94-90cf-75205d55ed47","task_type":"repost","work_id":"","episode_id":"","title":"リツイート","description":"","target_post_id":"repost:2136681
+[1]Kinda       |06:50:45 | 27-12-2026| daily: OK +10 poin score=4930
+--> [1]Kinda menjalankan: Auto All Tasks (2 pending)
+[1]Kinda       |06:50:46 | 27-12-2026| [1/2] d75d18d3 (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d75d18d3-093c-45ab-a55a-43319dc2803b","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213706443491705 | proof=https://x.com/kindazerica/status/2137078459431983392
+[1]Kinda       |06:50:46 | 27-12-2026| delay 10s...
+[1]Kinda       |06:50:57 | 27-12-2026| [2/2] 55678f5a (reply) verify OK http=200 resp={"ok":true,"already":false,"points":10,"taskState":{"tasks":[{"id":"d75d18d3-093c-45ab-a55a-43319dc2803b","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"213706443491705 | proof=https://x.com/kindazerica/status/2137078507433801304
+[1]Kinda       |06:50:57 | 27-12-2026| mode auto: verify 1 task pertama (pakai --limit N untuk atur, atau jalan interaktif untuk pilih).
+[1]Kinda       |06:50:58 | 27-12-2026| [1/1] d75d18d3 (reply) verify OK http=200 resp={"ok":true,"already":true,"points":10,"taskState":{"tasks":[{"id":"d75d18d3-093c-45ab-a55a-43319dc2803b","task_type":"reply","work_id":"","episode_id":"","title":"コメント","description":"","target_post_id":"2137064434917056 | proof=https://x.com/kindazerica/status/2137078487596567354
 --> [1]Kinda menjalankan: Watch Anime
-[1]Kinda       |06:58:57 | 26-12-2026| watch: semua video sudah completed
+[1]Kinda       |06:50:59 | 27-12-2026| watch: semua video sudah completed
 --> [1]Kinda menjalankan: Read Article
-[1]Kinda       |06:58:58 | 26-12-2026| news: 38/38 artikel selesai dibaca
-[1]Kinda       |06:58:59 | 26-12-2026| mint eligibility: {"userId":"2011447392286187520","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@kindazerica","status":"submitted","revision":"3caba48e-c8ca-41a7-884c-f8973481e4
-[1]Kinda       |06:58:59 | 26-12-2026| news: semua artikel sudah dibaca
+[1]Kinda       |06:51:00 | 27-12-2026| news: 38/38 artikel selesai dibaca
+[1]Kinda       |06:51:01 | 27-12-2026| mint eligibility: {"userId":"2011447392286187520","wallet":{"state":"registered","ready":true},"youtube":{"url":"https://www.youtube.com/@kindazerica","status":"submitted","revision":"3caba48e-c8ca-41a7-884c-f8973481e4
+[1]Kinda       |06:51:01 | 27-12-2026| news: semua artikel sudah dibaca
 --> [1]Kinda menjalankan: Quiz Anime
 --> [1]Kinda menjalankan: Music Missions (realtime, bisa lama!)
-[1]Kinda       |06:59:00 | 26-12-2026| music: kedua misi sudah tercapai, stop
-[1]Kinda       |06:59:00 | 26-12-2026| mission music-listens-10: sudah diklaim
-[1]Kinda       |06:59:00 | 26-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kinda       |06:59:00 | 26-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kinda       |06:51:02 | 27-12-2026| music: kedua misi sudah tercapai, stop
+[1]Kinda       |06:51:02 | 27-12-2026| mission music-listens-10: sudah diklaim
+[1]Kinda       |06:51:02 | 27-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kinda       |06:51:02 | 27-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Kinda menjalankan: Claim Missions
-[1]Kinda       |06:59:00 | 26-12-2026| mission music-listens-10: sudah diklaim
-[1]Kinda       |06:59:00 | 26-12-2026| mission music-minutes-30: sudah diklaim
-[1]Kinda       |06:59:00 | 26-12-2026| mission anime-completed-3: sudah diklaim
+[1]Kinda       |06:51:03 | 27-12-2026| mission music-listens-10: sudah diklaim
+[1]Kinda       |06:51:03 | 27-12-2026| mission music-minutes-30: sudah diklaim
+[1]Kinda       |06:51:03 | 27-12-2026| mission anime-completed-3: sudah diklaim
 --> [1]Kinda menjalankan: Check Eligibility
 
 --- eligibility [1]Kinda ---
-  @kindazerica | score=4860 rank=937
-  tasks    [#######-------------] 2/6
+  @kindazerica | score=4920 rank=914
+  tasks    [############--------] 3/5
   mission  music-listens-10:      claimed
   mission  music-minutes-30:      claimed
   mission  anime-completed-3:     claimed
@@ -57,17 +53,17 @@ mode AUTO: akun=1 menu=Claim Daily, Auto All Tasks, Verify Single Task, Watch An
   mint: requirementsMet=false mintOpen=false discord=true
 
 --> [1]Kinda menjalankan: Read Manga
-[1]Kinda       |06:59:03 | 26-12-2026| manga: 0/13 chapter belum completed
+[1]Kinda       |06:51:05 | 27-12-2026| manga: 0/13 chapter belum completed
 --> [1]Kinda menjalankan: Get Gift
-[1]Kinda       |06:59:05 | 26-12-2026| gift: 3/12 belum diterima
-[1]Kinda       |06:59:05 | 26-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kinda       |06:59:08 | 26-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
-[1]Kinda       |06:59:11 | 26-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kinda       |06:51:07 | 27-12-2026| gift: 3/12 belum diterima
+[1]Kinda       |06:51:07 | 27-12-2026| gift room-oshii-birthday-cake-20261202: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kinda       |06:51:10 | 27-12-2026| gift room-hologram-projector-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
+[1]Kinda       |06:51:12 | 27-12-2026| gift room-oshii-bottle-20261102: GAGAL http=403 resp={"error":"OSHI NFTを持っている家族だけが受け取れるプレゼントです。"}
 --> [1]Kinda menjalankan: Setup Profile
-[1]Kinda       |06:59:13 | 26-12-2026| profile: bio="https://x.com/kindazerica" fav=mony rewardAt=1791711588
-[1]Kinda       |06:59:13 | 26-12-2026| profile: bonus sudah diklaim, skip
+[1]Kinda       |06:51:15 | 27-12-2026| profile: bio="https://x.com/kindazerica" fav=mony rewardAt=1791711588
+[1]Kinda       |06:51:15 | 27-12-2026| profile: bonus sudah diklaim, skip
 --> [1]Kinda menjalankan: Bind Wallet
-[1]Kinda       |06:59:14 | 26-12-2026| wallet: sudah terikat 73hks3t6vd... (solana)
+[1]Kinda       |06:51:15 | 27-12-2026| wallet: sudah terikat 73hks3t6vd... (solana)
 
 == RINGKASAN ==
-- Kinda: daily=claimed | tasks OK 5/5 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
+- Kinda: daily=claimed | tasks OK 3/3 | misi klaim 0 (+0pt) | kuis benar 0 (+0pt) | watch 0/0 completed | musik 0 trek ~0s | artikel 0 dibaca | manga 0/13 completed | gift 0/12 diterima | profile - | wallet bound | mint req=false open=false
